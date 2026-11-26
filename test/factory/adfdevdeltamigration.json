@@ -1,0 +1,16 @@
+{
+	"name": "adfdevdeltamigration",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4254c2e5-3285-4b62-a939-33b3f4c4f777",
+		"tenantId": "ca97d0c9-28fc-41e0-b5eb-5f371e4b5b75"
+	}
+}
