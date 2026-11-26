@@ -1,0 +1,183 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevdeltamigration"
+		},
+		"ADLS_SQLTABLE_Parquet_accountKey": {
+			"value": ""
+		},
+		"LSINCREMENTALDATA_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_PARQEST_accountKey": {
+			"value": ""
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_OUT_accountKey": {
+			"value": ""
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_TABLE_password": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE1_password": {
+			"value": ""
+		},
+		"LS_Lookup_WatermarkTable_password": {
+			"value": ""
+		},
+		"LS_ONPREM_SQLSERVER_DW_password": {
+			"value": ""
+		},
+		"LS_ONPrem_sqlserver_DW1_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_DW_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TBLLKU_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TBLLKUP_password": {
+			"value": ""
+		},
+		"LS_SQLTABLE_WATERMRK_DW_password": {
+			"value": ""
+		},
+		"LS_SQLWATERMRK_TABLE_password": {
+			"value": ""
+		},
+		"LS_SQL_INCREMENTAL_PIPELINE_password": {
+			"value": ""
+		},
+		"ADLS_SQLTABLE_Parquet_properties_typeProperties_url": {
+			"value": "https://adlsdevdletamigration.dfs.core.windows.net/"
+		},
+		"LSINCREMENTALDATA_properties_typeProperties_url": {
+			"value": "https://adlsdevdletamigration.dfs.core.windows.net/"
+		},
+		"LS_ADLS_PARQEST_properties_typeProperties_url": {
+			"value": "https://adlsdevdletamigration.dfs.core.windows.net/"
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_OUT_properties_typeProperties_url": {
+			"value": "https://adlsdevdletamigration.dfs.core.windows.net/"
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_TABLE_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_TABLE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_CPYSQL_FULL_INCTLOAD_TABLE_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": " DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_LKUP_MAX_VALUE1_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE1_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_LKUP_MAX_VALUE1_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_Lookup_WatermarkTable_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_Lookup_WatermarkTable_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_Lookup_WatermarkTable_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_ONPREM_SQLSERVER_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_ONPREM_SQLSERVER_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_ONPREM_SQLSERVER_DW_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_ONPrem_sqlserver_DW1_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_ONPrem_sqlserver_DW1_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_ONPrem_sqlserver_DW1_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQLSERVER_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_DW_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQLSERVER_TBLLKU_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TBLLKU_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_TBLLKU_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQLTABLE_WATERMRK_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQLTABLE_WATERMRK_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLTABLE_WATERMRK_DW_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQLWATERMRK_TABLE_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQLWATERMRK_TABLE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLWATERMRK_TABLE_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"LS_SQL_INCREMENTAL_PIPELINE_properties_typeProperties_server": {
+			"value": "DESKTOP-MVKEP7Q\\SQLEXPRESS"
+		},
+		"LS_SQL_INCREMENTAL_PIPELINE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQL_INCREMENTAL_PIPELINE_properties_typeProperties_userName": {
+			"value": "Admin"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
